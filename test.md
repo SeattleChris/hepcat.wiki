@@ -5,8 +5,8 @@ Does this test page show up on the GitHub repo?
 [x] First Check
 [ ] Second Check
 
-- [x] First in a list
-- [ ] Second in a list
+- [ ] First in a list
+- [x] Second in a list
 
-- [] Another list first item
+- [x] Another list first item
 - [] another list second item
